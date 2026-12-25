@@ -14,6 +14,8 @@ __pycache__/
 .coverage.*
 htmlcov/
 *.egg-info/
+.ipynb_checkpoints/
+.jupyter/
 
 # JavaScript / Expo dependencies and generated files
 node_modules/
@@ -28,6 +30,12 @@ expo-env.d.ts
 /mobile/ios/
 .gradle/
 .kotlin/
+.turbo/
+.eslintcache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 
 # Environment variables: publish templates only
 .env
@@ -55,10 +63,17 @@ service-account*.json
 /backend/datasets/
 /training/data/
 /training/datasets/
+/Meat Detection.v*.yolo*/
+/Meat-Detection-*/
+/test assets/
 uploads/
+
+# Local Colab notebook copy with training outputs
+/Bản_sao_của_how_to_finetune_rf_detr_on_detection_dataset.ipynb
 
 # Model weights, exports, training outputs and experiment caches
 *.pt
+!/backend/models/best.pt
 *.pth
 *.ckpt
 *.onnx
@@ -73,6 +88,8 @@ runs/
 checkpoints/
 wandb/
 mlruns/
+lightning_logs/
+events.out.tfevents.*
 *.cache
 
 # Archives and built applications

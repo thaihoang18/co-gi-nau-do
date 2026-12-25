@@ -2,58 +2,70 @@ from schema.detection import ImageResponse
 from io import BytesIO
 from pathlib import Path
 from PIL import Image, ImageOps
-from ultralytics import YOLO
+#from ultralytics import YOLO
+from rfdetr import RFDETRSmall 
 from schema.detection import Detection, ImageResponse
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-model = YOLO(str(BASE_DIR / "models" / "yolo26n.pt"))
+#model = YOLO(str(BASE_DIR / "models" / "yolo26n.pt"))
+
+model = RFDETRSmall(
+    pretrain_weights=str(
+        BASE_DIR / "models" / "rfdetr_meat_v10.pth"
+    ),
+    num_classes=10
+)
 
 def process_image(
     image_bytes: bytes,
     filename: str,
 ) -> ImageResponse:
-    # Đọc ảnh từ dữ liệu mobile gửi lên.
+
+    #Đọc ảnh từ dữ liệu binary mà mobile gửi lên
     with Image.open(BytesIO(image_bytes)) as original:
         image = ImageOps.exif_transpose(original).convert("RGB")
 
-    # Dự đoán trực tiếp trên ảnh trong bộ nhớ.
-    results = model.predict( # type: ignore
-        source=image,
-        device="cpu",
-        conf=0.25,
-        save=False,
+    #Lấy kích thước ảnh gốc để mobile tính toán
+    image_width, image_height = image.size
+
+    #Thực hiện nhận diện bằng RF-DETR Small (50% trở lên)
+    results = model.predict(
+        image,
+        threshold=0.5
     )
 
-    result = results[0] # type: ignore
-
-    image_height, image_width = result.orig_shape # type: ignore
-
+    # danh sách lưu các đối tượng nhận diện được
     detections = []
 
-    for box in result.boxes: # type: ignore
-        class_id = int(box.cls.item()) # type: ignore
-        coordinates = box.xyxy[0].tolist() # type: ignore
+    # Duyệt từng đối tượng, lấy ID, confidence và bounding box
+    for class_id, confidence, bbox in zip( # type: ignore
+        results.class_id, # type: ignore
+        results.confidence, # type: ignore
+        results.xyxy # type: ignore
+    ):
+        # Chuyển class ID sang kiểu int của Python
+        class_id = int(class_id) # type: ignore
 
+        # Chuẩn hóa kết quả theo schema Detection
         detection = Detection(
             class_id=class_id,
-            name=result.names[class_id], # type: ignore
-            confidence=float(box.conf.item()), # type: ignore
-            bbox=(
-                coordinates[0],
-                coordinates[1],
-                coordinates[2],
-                coordinates[3],
-            ), # type: ignore
+            name=model.class_names[class_id],
+            confidence=float(confidence), # type: ignore
+
+            # Bounding box có dạng (x1, y1, x2, y2)
+            bbox=tuple(float(value) for value in bbox) # type: ignore
         )
 
+        # Thêm đối tượng vào danh sách kết quả
         detections.append(detection) # type: ignore
 
+    #Trả về kết quả nhận diện cho mobile thông qua FastAPI
     return ImageResponse(
         filename=filename,
         size_bytes=len(image_bytes),
         message="Đã xử lý nhận diện",
-        image_width=image_width, # type: ignore
-        image_height=image_height, # type: ignore
-        detections=detections, # type: ignore
+        image_width=image_width,
+        image_height=image_height,
+        detections=detections # type: ignore
     )

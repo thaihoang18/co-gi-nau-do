@@ -27,7 +27,7 @@ co-gi-nau-do/
 │   ├── api/                 Endpoint FastAPI
 │   ├── schema/              Cấu trúc dữ liệu Pydantic
 │   ├── services/            Xử lý ảnh và gọi YOLO
-│   ├── models/              Hướng dẫn trọng số; file .pt không đưa vào Git
+│   ├── models/              Hướng dẫn trọng số và checkpoint best.pt
 │   ├── main.py
 │   ├── requirements.txt
 │   └── try_yolo.py          Thử inference độc lập

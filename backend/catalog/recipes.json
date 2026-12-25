@@ -1,0 +1,106 @@
+[
+  {
+    "id": "bo-xao-hanh-tay",
+    "name": "Bò xào hành tây",
+    "category": "main",
+    "servings": 2,
+    "total_minutes": 20,
+    "ingredients": [
+      {
+        "slug": "beef",
+        "role": "main",
+        "required": true,
+        "amount": 250,
+        "unit": "g"
+      },
+      {
+        "slug": "onion",
+        "role": "side",
+        "required": true,
+        "amount": 1,
+        "unit": "củ"
+      }
+    ],
+    "pantry_items": ["1 muỗng canh dầu ăn", "Muối và tiêu vừa ăn","1 tép gừng"],
+    "steps": [
+      "Thái thịt bò thành lát mỏng ngang thớ. Bóc vỏ hành tây và cắt múi cau.",
+      "Ướp thịt bò với một ít muối, dầu ăn, gừng và tiêu trong khoảng 15 phút.",
+      "Làm nóng dầu trong chảo, xào thịt bò trên lửa lớn đến khi thịt chín rồi cho ra đĩa.",
+      "Xào hành tây trong cùng chảo đến khi vừa mềm. Cho thịt bò trở lại, đảo đều và nêm lại vừa ăn."
+    ]
+  },
+  {
+  "id": "ga-xao-sa",
+  "name": "Gà xào sả",
+  "category": "main",
+  "servings": 2,
+  "total_minutes": 25,
+  "ingredients": [
+    { "slug": "chicken", "role": "main", "required": true, "amount": 300, "unit": "g" },
+    { "slug": "lemongrass", "role": "seasoning", "required": true, "amount": 2, "unit": "cây" },
+    { "slug": "garlic", "role": "seasoning", "required": false, "amount": 2, "unit": "tép" }
+  ],
+  "pantry_items": ["1 muỗng canh dầu ăn", "1 muỗng canh nước mắm", "1 muỗng cà phê đường"],
+  "steps": [
+    "Thái thịt gà bỏ xương thành miếng vừa ăn. Băm nhỏ phần non của sả và tỏi nếu có.",
+    "Ướp gà với nước mắm, đường và một nửa lượng sả trong 10 phút.",
+    "Làm nóng dầu, phi thơm phần sả còn lại cùng tỏi nếu có.",
+    "Cho gà vào xào đến khi chín đều, nêm lại vừa ăn."
+  ]
+  },
+  {
+  "id": "thit-kho-trung",
+  "name": "Thịt kho trứng",
+  "category": "main",
+  "servings": 2,
+  "total_minutes": 45,
+  "ingredients": [
+    { "slug": "pork", "role": "main", "required": true, "amount": 300, "unit": "g" },
+    { "slug": "egg", "role": "main", "required": true, "amount": 2, "unit": "quả" },
+    { "slug": "garlic", "role": "seasoning", "required": false, "amount": 2, "unit": "tép" }
+  ],
+  "pantry_items": ["1 muỗng canh nước mắm", "1 muỗng cà phê đường", "300 ml nước"],
+  "steps": [
+    "Luộc chín trứng, để nguội rồi bóc vỏ.",
+    "Cắt thịt lợn thành miếng vừa ăn. Ướp với nước mắm, đường và tỏi băm nếu có.",
+    "Đảo thịt trong nồi đến khi săn lại, thêm nước và đun sôi.",
+    "Hạ nhỏ lửa, cho trứng vào kho cùng đến khi thịt chín mềm và nước kho sánh lại."
+  ]
+  },
+  {
+  "id": "dau-phu-sot-ca-chua",
+  "name": "Đậu phụ sốt cà chua",
+  "category": "main",
+  "servings": 2,
+  "total_minutes": 20,
+  "ingredients": [
+    { "slug": "tofu", "role": "main", "required": true, "amount": 300, "unit": "g" },
+    { "slug": "tomato", "role": "side", "required": true, "amount": 2, "unit": "quả" },
+    { "slug": "scallion", "role": "seasoning", "required": false, "amount": 1, "unit": "nhánh" }
+  ],
+  "pantry_items": ["2 muỗng canh dầu ăn", "Muối vừa ăn", "50 ml nước"],
+  "steps": [
+    "Cắt đậu phụ thành miếng vừa ăn, thấm khô. Rửa sạch cà chua rồi thái nhỏ.",
+    "Làm nóng dầu, rán vàng các mặt đậu phụ rồi gắp ra.",
+    "Xào cà chua với một ít muối, thêm nước và đun đến khi cà chua mềm thành sốt.",
+    "Cho đậu phụ vào sốt, đun nhỏ lửa khoảng 5 phút. Rắc hành lá thái nhỏ nếu có."
+  ]
+  },
+  {
+  "id": "canh-bap-cai",
+  "name": "Canh bắp cải",
+  "category": "soup",
+  "servings": 2,
+  "total_minutes": 15,
+  "ingredients": [
+    { "slug": "cabbage", "role": "main", "required": true, "amount": 250, "unit": "g" },
+    { "slug": "scallion", "role": "seasoning", "required": false, "amount": 1, "unit": "nhánh" }
+  ],
+  "pantry_items": ["600 ml nước", "Muối và tiêu vừa ăn"],
+  "steps": [
+    "Tách lá bắp cải, rửa sạch và cắt miếng vừa ăn.",
+    "Đun sôi nước, cho phần cuống dày vào trước rồi thêm phần lá.",
+    "Nấu đến khi bắp cải vừa mềm, nêm muối và tiêu. Thêm hành lá thái nhỏ nếu có rồi tắt bếp."
+  ]
+ }
+]

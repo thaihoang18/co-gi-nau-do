@@ -6,3 +6,4 @@ pydantic==2.14.0
 ultralytics==8.4.189
 pillow==13.0.0
 torch==2.14.1
+rfdetr==1.13.0
