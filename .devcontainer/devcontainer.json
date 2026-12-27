@@ -1,0 +1,8 @@
+{
+  "name": "Food AI demo",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
+  "runArgs": ["--device=/dev/net/tun"],
+  "features": {
+    "ghcr.io/tailscale/codespace/tailscale": {}
+  }
+}
