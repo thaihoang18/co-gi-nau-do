@@ -4,7 +4,20 @@
     "name": "Bò xào hành tây",
     "category": "main",
     "servings": 2,
-    "total_minutes": 20,
+    "total_minutes": 30,
+    "description": "Thịt bò thái mỏng xào cùng hành tây, nêm gừng và tiêu. Hành tây vừa mềm, vẫn giữ độ giòn nhẹ.",
+    "method": "stir_fry",
+    "prep_minutes": 5,
+    "marinate_minutes": 15,
+    "cook_minutes": 10,
+    "uses_added_oil": true,
+    "nutrition_per_serving": {
+    "calories_kcal": 273,
+    "protein_g": 27.1,
+    "fat_g": 15.8,
+    "carbs_g": 4.7,
+    "source": "USDA FoodData Central: flank steak sống (169563), hành tây sống (170000). Dầu ô liu: OHSU Nutrition Card Set, trang 20. Tính cho 2 khẩu phần, giả định dùng hết dầu, bỏ qua gừng và tiêu."
+    },
     "ingredients": [
       {
         "slug": "beef",
@@ -17,8 +30,8 @@
         "slug": "onion",
         "role": "side",
         "required": true,
-        "amount": 1,
-        "unit": "củ"
+        "amount": 100,
+        "unit": "g"
       }
     ],
     "pantry_items": ["1 muỗng canh dầu ăn", "Muối và tiêu vừa ăn","1 tép gừng"],
@@ -35,9 +48,22 @@
   "category": "main",
   "servings": 2,
   "total_minutes": 25,
+  "description": "Thịt gà thái miếng vừa ăn, ướp nước mắm rồi xào cùng sả băm. Món có vị mặn ngọt nhẹ, thơm mùi sả phi.",
+  "method": "stir_fry",
+  "prep_minutes": 5,
+  "marinate_minutes": 10,
+  "cook_minutes": 10,
+  "uses_added_oil": true,
+  "nutrition_per_serving": {
+  "calories_kcal": 260,
+  "protein_g": 34.4,
+  "fat_g": 10.8,
+  "carbs_g": 4.8,
+  "source": "Ước tính từ USDA SR Legacy: ức gà sống bỏ da và xương (05062), sả (168573), nước mắm (06179), đường cát. Dầu ô liu theo OHSU Nutrition Card Set, trang 20. Cả món gồm 300 g ức gà, 20 g sả, 18 g nước mắm, 4 g đường và 13,5 g dầu, chia 2 phần. Tính hết dầu và nước ướp, bỏ qua tỏi tùy chọn."
+  },
   "ingredients": [
     { "slug": "chicken", "role": "main", "required": true, "amount": 300, "unit": "g" },
-    { "slug": "lemongrass", "role": "seasoning", "required": true, "amount": 2, "unit": "cây" },
+    { "slug": "lemongrass", "role": "seasoning", "required": true, "amount": 20, "unit": "g" },
     { "slug": "garlic", "role": "seasoning", "required": false, "amount": 2, "unit": "tép" }
   ],
   "pantry_items": ["1 muỗng canh dầu ăn", "1 muỗng canh nước mắm", "1 muỗng cà phê đường"],
@@ -54,6 +80,19 @@
   "category": "main",
   "servings": 2,
   "total_minutes": 45,
+  "description": "Thịt lợn kho cùng trứng luộc trong nước mắm pha đường. Thịt thái miếng nhỏ, trứng thấm nước kho, thích hợp ăn cùng cơm.",
+  "method": "braise",
+  "prep_minutes": 10,
+  "marinate_minutes": 5,
+  "cook_minutes": 30,
+  "uses_added_oil": false,
+  "nutrition_per_serving": {
+  "calories_kcal": 262,
+  "protein_g": 37.7,
+  "fat_g": 10.1,
+  "carbs_g": 2.7,
+  "source": "Ước tính từ USDA: thịt thăn lợn sống (10218), trứng nguyên quả (01123), nước mắm (06179) và đường cát. Cả món gồm 300 g thịt thăn, 100 g trứng không vỏ, 18 g nước mắm và 4 g đường, chia 2 phần. Tính hết nước kho, bỏ qua tỏi tùy chọn."
+  },
   "ingredients": [
     { "slug": "pork", "role": "main", "required": true, "amount": 300, "unit": "g" },
     { "slug": "egg", "role": "main", "required": true, "amount": 2, "unit": "quả" },
@@ -61,8 +100,8 @@
   ],
   "pantry_items": ["1 muỗng canh nước mắm", "1 muỗng cà phê đường", "300 ml nước"],
   "steps": [
-    "Luộc chín trứng, để nguội rồi bóc vỏ.",
-    "Cắt thịt lợn thành miếng vừa ăn. Ướp với nước mắm, đường và tỏi băm nếu có.",
+    "Luộc chín 2 quả trứng cỡ lớn, để nguội rồi bóc vỏ. Trong lúc luộc, cắt thịt thăn lợn thành miếng nhỏ vừa ăn.",
+    "Ướp thịt với nước mắm, đường và tỏi băm nếu có trong 5 phút.",
     "Đảo thịt trong nồi đến khi săn lại, thêm nước và đun sôi.",
     "Hạ nhỏ lửa, cho trứng vào kho cùng đến khi thịt chín mềm và nước kho sánh lại."
   ]
@@ -73,9 +112,22 @@
   "category": "main",
   "servings": 2,
   "total_minutes": 20,
+  "description": "Đậu phụ rán vàng rồi đun cùng sốt cà chua tươi. Bên ngoài đậu thấm sốt chua nhẹ, bên trong vẫn mềm.",
+  "method": "pan_fry_and_simmer",
+  "prep_minutes": 5,
+  "marinate_minutes": 0,
+  "cook_minutes": 15,
+  "uses_added_oil": true,
+  "nutrition_per_serving": {
+  "calories_kcal": 251,
+  "protein_g": 13.0,
+  "fat_g": 20.4,
+  "carbs_g": 6.7,
+  "source": "Ước tính từ USDA FoodData Central: đậu phụ thường chưa rán (172476), cà chua sống (170457). Dầu ô liu theo OHSU Nutrition Card Set, trang 20. Cả món gồm 300 g đậu phụ, 200 g cà chua và 27 g dầu ô liu, chia 2 phần. Giả định dùng hết dầu, bỏ qua hành lá tùy chọn."
+  },
   "ingredients": [
     { "slug": "tofu", "role": "main", "required": true, "amount": 300, "unit": "g" },
-    { "slug": "tomato", "role": "side", "required": true, "amount": 2, "unit": "quả" },
+    { "slug": "tomato", "role": "side", "required": true, "amount": 200, "unit": "g" },
     { "slug": "scallion", "role": "seasoning", "required": false, "amount": 1, "unit": "nhánh" }
   ],
   "pantry_items": ["2 muỗng canh dầu ăn", "Muối vừa ăn", "50 ml nước"],
@@ -92,6 +144,19 @@
   "category": "soup",
   "servings": 2,
   "total_minutes": 15,
+  "description": "Canh bắp cải nấu với nước, nêm muối và tiêu. Phần cuống được cho vào trước để khi ăn cả cuống và lá đều vừa mềm.",
+  "method": "boil",
+  "prep_minutes": 5,
+  "marinate_minutes": 0,
+  "cook_minutes": 10,
+  "uses_added_oil": false,
+  "nutrition_per_serving": {
+  "calories_kcal": 31,
+  "protein_g": 1.6,
+  "fat_g": 0.1,
+  "carbs_g": 7.3,
+  "source": "Ước tính từ USDA FoodData Central: bắp cải sống (169975). Cả món dùng 250 g bắp cải và 600 ml nước, chia 2 phần. Bỏ qua tiêu và hành lá tùy chọn."
+  },
   "ingredients": [
     { "slug": "cabbage", "role": "main", "required": true, "amount": 250, "unit": "g" },
     { "slug": "scallion", "role": "seasoning", "required": false, "amount": 1, "unit": "nhánh" }

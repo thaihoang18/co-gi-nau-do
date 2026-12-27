@@ -1,6 +1,7 @@
+from typing import TypedDict
 import json
 from pathlib import Path
-from typing import TypedDict
+from typing import NotRequired, TypedDict
 
 # Mô tả một nguyên liệu trong công thức
 class RecipeIngredient(TypedDict):
@@ -10,6 +11,13 @@ class RecipeIngredient(TypedDict):
     amount: float
     unit: str
 
+# Giá trị dinh dưỡng ước tính trên một khẩu phần
+class NutritionPerServing(TypedDict):
+    calories_kcal: float | None
+    protein_g: float | None
+    fat_g: float | None
+    carbs_g: float | None
+    source: str | None
 
 # Mô tả một công thức trong recipes.json
 class Recipe(TypedDict):
@@ -18,6 +26,13 @@ class Recipe(TypedDict):
     category: str
     servings: int
     total_minutes: int
+    description: NotRequired[str]
+    method: NotRequired[str]
+    prep_minutes: NotRequired[int]
+    marinate_minutes: NotRequired[int]
+    cook_minutes: NotRequired[int]
+    uses_added_oil: NotRequired[bool]
+    nutrition_per_serving: NotRequired[NutritionPerServing]
     ingredients: list[RecipeIngredient]
     pantry_items: list[str]
     steps: list[str]
@@ -138,8 +153,7 @@ def recommend_recipes(ingredients: list[str]) -> list[RecipeSuggestion]:
     # Mức ưu tiên nhỏ hơn đứng trước. Cùng mức thì điểm cao hơn đứng trước.
     suggestions.sort(key=lambda item: (item["priority"], -item["score"]))
 
-    # Màn hình MVP hiển thị tối đa 5 món
-    return suggestions[:5]
+    return suggestions
 
 def get_recipe_by_id(recipe_id: str) -> Recipe | None:
     # Duyệt kho công thức và trả về ngay khi tìm thấy ID khớp

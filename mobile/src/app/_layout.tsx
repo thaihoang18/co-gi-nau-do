@@ -1,5 +1,10 @@
 import { Stack } from "expo-router";
+import { ServingsProvider } from "../context/servings";
 
 export default function Layout() {
-    return<Stack />;
+    return (
+        <ServingsProvider>
+            <Stack />
+        </ServingsProvider>
+    );
 }
